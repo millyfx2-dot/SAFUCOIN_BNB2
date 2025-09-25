@@ -1,0 +1,14 @@
+import Head from "next/head";
+import "../styles/globals.css";
+
+export default function App({ Component, pageProps }) {
+  return (
+    <>
+      <Head>
+        <title>Safucoin_bnb</title>
+        <link rel="icon" href="/logo.png" />
+      </Head>
+      <Component {...pageProps} />
+    </>
+  );
+}
